@@ -1,0 +1,88 @@
+
+
+body{ 
+
+    background:url("../imagenes/fondo2.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+a{
+    font-size: 32px;
+    text-decoration: none;
+    margin: 32px;
+    background: rgb(143, 184, 188);
+    padding: 20px;
+    display:  inline-block;
+    color: rgb(0, 0, 0);
+    box-shadow: 5px 5px 5px 5px rgb(110, 255, 20);
+
+    
+}
+a:hover{
+    box-shadow: 4px 4px 4px 4px purple;
+    background: rgba(143, 188, 151, 0.263);
+    color: rgb(115, 0, 255);
+}
+a.active{
+    box-shadow: none;
+    background: forestgreen;
+    color:yellow;
+    
+}
+div{
+
+    width: 75%;
+    background:thistle ;
+    height: 85px;
+    margin: 25px;
+    padding: 25px;
+    border: 5px solid magenta;
+}
+
+h1{ 
+
+    
+ background:url("../imagenes/abc.jpg");
+
+    color:rgb(72, 0, 255);
+    text-align: center;
+    font-size: 45px;
+    font-family: 'arial';
+}
+
+h2{
+
+    color: chartreuse;
+    text-align: left;
+    font-size:35px ;
+    font-family: 'arial';
+}
+
+
+h3{
+
+
+    color: darkorange;
+    text-align: left;
+    font-size: 25px;
+    font-family: 'arial';
+}
+
+p{
+
+    color:black;
+    text-align: justify;
+    font-size: 18px;
+    font-family: 'arial';
+}
+
+img{
+
+    width: 350px;
+    height: 250px;
+    margin: 25px;
+    align-items: center;
+    border-radius: 50px;
+    border: 15px  groove black;
+}
